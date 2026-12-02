@@ -56,7 +56,7 @@ AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
 AnnotateSuffix=
 AnnotateScope=All
-AnnotateOrder=-1
+AnnotateOrder=0
 DoLibraryUpdate=1
 DoDatabaseUpdate=1
 ClassGenCCAutoEnabled=1
@@ -73,7 +73,7 @@ AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
 AnnotateSuffix=
 AnnotateScope=All
-AnnotateOrder=-1
+AnnotateOrder=1
 DoLibraryUpdate=1
 DoDatabaseUpdate=1
 ClassGenCCAutoEnabled=1
@@ -90,7 +90,7 @@ AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
 AnnotateSuffix=
 AnnotateScope=All
-AnnotateOrder=-1
+AnnotateOrder=2
 DoLibraryUpdate=1
 DoDatabaseUpdate=1
 ClassGenCCAutoEnabled=1
@@ -107,7 +107,7 @@ AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
 AnnotateSuffix=
 AnnotateScope=All
-AnnotateOrder=-1
+AnnotateOrder=3
 DoLibraryUpdate=1
 DoDatabaseUpdate=1
 ClassGenCCAutoEnabled=1
@@ -124,7 +124,7 @@ AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
 AnnotateSuffix=
 AnnotateScope=All
-AnnotateOrder=-1
+AnnotateOrder=4
 DoLibraryUpdate=1
 DoDatabaseUpdate=1
 ClassGenCCAutoEnabled=1
@@ -135,30 +135,13 @@ GenerateClassCluster=0
 DocumentUniqueId=HFLLLGMQ
 
 [Document6]
-DocumentPath=connect.SchDoc
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=HVRKMXWN
-
-[Document7]
 DocumentPath=usb_uart_esp32c5.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
 AnnotateSuffix=
 AnnotateScope=All
-AnnotateOrder=-1
+AnnotateOrder=6
 DoLibraryUpdate=1
 DoDatabaseUpdate=1
 ClassGenCCAutoEnabled=1
@@ -168,48 +151,14 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=BGPUXOKV
 
-[Document8]
-DocumentPath=lib\Project Outputs for VIETTIEN_2\VIETTIEN.IntLib
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=
-
-[Document9]
-DocumentPath=lib\Project Outputs for VIETTIEN_2\VIETTIEN_2.IntLib
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=
-
-[Document10]
+[Document7]
 DocumentPath=Codec.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
 AnnotateSuffix=
 AnnotateScope=All
-AnnotateOrder=-1
+AnnotateOrder=7
 DoLibraryUpdate=1
 DoDatabaseUpdate=1
 ClassGenCCAutoEnabled=1
@@ -219,14 +168,14 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=YXZKQPBI
 
-[Document11]
+[Document8]
 DocumentPath=PA_SPEAKER_MIC.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
 AnnotateSuffix=
 AnnotateScope=All
-AnnotateOrder=-1
+AnnotateOrder=8
 DoLibraryUpdate=1
 DoDatabaseUpdate=1
 ClassGenCCAutoEnabled=1
@@ -236,8 +185,42 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=BOELCQHM
 
-[Document12]
+[Document9]
 DocumentPath=ethernet.SchDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=9
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=MORETRTR
+
+[Document10]
+DocumentPath=Lora.SchDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=10
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=OGQJBEEJ
+
+[Document11]
+DocumentPath=PCB.PcbDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -251,7 +234,7 @@ ClassGenCCAutoRoomEnabled=0
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=MORETRTR
+DocumentUniqueId=GWVVUESG
 
 [Configuration1]
 Name=Sources
@@ -1264,6 +1247,332 @@ SelectedOnly=0
 UpdateVariants=1
 UpdateToLatestRevision=1
 PartTypes=0
+ComponentLibIdentifierKind0=Library Name And Type
+ComponentLibraryIdentifier0=VIETTIEN.IntLib
+ComponentDesignItemID0=B340A-E3/61T
+ComponentSymbolReference0=B340A-E3/61T
+ComponentUpdate0=1
+ComponentIsDeviceSheet0=0
+ComponentLibIdentifierKind1=Library Name And Type
+ComponentLibraryIdentifier1=VIETTIEN.IntLib
+ComponentDesignItemID1=cap_0402_VJ0402D100MXCAP
+ComponentSymbolReference1=cap_0402_VJ0402D100MXCAP
+ComponentUpdate1=1
+ComponentIsDeviceSheet1=0
+ComponentLibIdentifierKind2=Library Name And Type
+ComponentLibraryIdentifier2=VIETTIEN.IntLib
+ComponentDesignItemID2=cap_0603_VJ0603D3R9DXCAP
+ComponentSymbolReference2=cap_0603_VJ0603D3R9DXCAP
+ComponentUpdate2=1
+ComponentIsDeviceSheet2=0
+ComponentLibIdentifierKind3=Library Name And Type
+ComponentLibraryIdentifier3=VIETTIEN.IntLib
+ComponentDesignItemID3=cap_1206_VJ1206A330JXCAP
+ComponentSymbolReference3=cap_1206_VJ1206A330JXCAP
+ComponentUpdate3=1
+ComponentIsDeviceSheet3=0
+ComponentLibIdentifierKind4=Library Name And Type
+ComponentLibraryIdentifier4=VIETTIEN.IntLib
+ComponentDesignItemID4=E32-433T20S
+ComponentSymbolReference4=E32-433T20S
+ComponentUpdate4=1
+ComponentIsDeviceSheet4=0
+ComponentLibIdentifierKind5=Library Name And Type
+ComponentLibraryIdentifier5=VIETTIEN.IntLib
+ComponentDesignItemID5=INTERFACE-CP2102-GMR(QFN28)
+ComponentSymbolReference5=INTERFACE-CP2102-GMR(QFN28)
+ComponentUpdate5=1
+ComponentIsDeviceSheet5=0
+ComponentLibIdentifierKind6=Library Name And Type
+ComponentLibraryIdentifier6=VIETTIEN.IntLib
+ComponentDesignItemID6=Nut Nhan 2 Chan SMD 3x6x2.5
+ComponentSymbolReference6=Nut Nhan 2 Chan SMD 3x6x2.5
+ComponentUpdate6=1
+ComponentIsDeviceSheet6=0
+ComponentLibIdentifierKind7=Library Name And Type
+ComponentLibraryIdentifier7=VIETTIEN.IntLib
+ComponentDesignItemID7=RASPBERRY_INTERFACE
+ComponentSymbolReference7=RASPBERRY_INTERFACE
+ComponentUpdate7=1
+ComponentIsDeviceSheet7=0
+ComponentLibIdentifierKind8=Library Name And Type
+ComponentLibraryIdentifier8=VIETTIEN.IntLib
+ComponentDesignItemID8=res_0402_ERJU02F5102X
+ComponentSymbolReference8=res_0402_ERJU02F5102X
+ComponentUpdate8=1
+ComponentIsDeviceSheet8=0
+ComponentLibIdentifierKind9=Library Name And Type
+ComponentLibraryIdentifier9=VIETTIEN.IntLib
+ComponentDesignItemID9=RT9193-33GB
+ComponentSymbolReference9=RT9193-33GB
+ComponentUpdate9=1
+ComponentIsDeviceSheet9=0
+ComponentLibIdentifierKind10=Library Name And Type
+ComponentLibraryIdentifier10=VIETTIEN.IntLib
+ComponentDesignItemID10=S2B-PH-SM4-TB
+ComponentSymbolReference10=S2B-PH-SM4-TB
+ComponentUpdate10=1
+ComponentIsDeviceSheet10=0
+ComponentLibIdentifierKind11=Library Name And Type
+ComponentLibraryIdentifier11=VIETTIEN.IntLib
+ComponentDesignItemID11=USBLC6-2SC6
+ComponentSymbolReference11=USBLC6-2SC6
+ComponentUpdate11=1
+ComponentIsDeviceSheet11=0
+ComponentLibIdentifierKind12=Library Name And Type
+ComponentLibraryIdentifier12=VIETTIEN.IntLib
+ComponentDesignItemID12=WL-SMCW_1206
+ComponentSymbolReference12=WL-SMCW_1206
+ComponentUpdate12=1
+ComponentIsDeviceSheet12=0
+ComponentLibIdentifierKind13=Library Name And Type
+ComponentLibraryIdentifier13=VIETTIEN_2.IntLib
+ComponentDesignItemID13=10151348-00011LF
+ComponentSymbolReference13=10151348-00011LF
+ComponentUpdate13=1
+ComponentIsDeviceSheet13=0
+ComponentLibIdentifierKind14=Library Name And Type
+ComponentLibraryIdentifier14=VIETTIEN_2.IntLib
+ComponentDesignItemID14=104031-0811
+ComponentSymbolReference14=104031-0811
+ComponentUpdate14=1
+ComponentIsDeviceSheet14=0
+ComponentLibIdentifierKind15=Library Name And Type
+ComponentLibraryIdentifier15=VIETTIEN_2.IntLib
+ComponentDesignItemID15=2-1734742-2
+ComponentSymbolReference15=2-1734742-2
+ComponentUpdate15=1
+ComponentIsDeviceSheet15=0
+ComponentLibIdentifierKind16=Library Name And Type
+ComponentLibraryIdentifier16=VIETTIEN_2.IntLib
+ComponentDesignItemID16=ABS07-32.768KHZ-T
+ComponentSymbolReference16=ABS07-32.768KHZ-T
+ComponentUpdate16=1
+ComponentIsDeviceSheet16=0
+ComponentLibIdentifierKind17=Library Name And Type
+ComponentLibraryIdentifier17=VIETTIEN_2.IntLib
+ComponentDesignItemID17=AO3401
+ComponentSymbolReference17=AO3401
+ComponentUpdate17=1
+ComponentIsDeviceSheet17=0
+ComponentLibIdentifierKind18=Library Name And Type
+ComponentLibraryIdentifier18=VIETTIEN_2.IntLib
+ComponentDesignItemID18=BC847BDW1T1G
+ComponentSymbolReference18=BC847BDW1T1G
+ComponentUpdate18=1
+ComponentIsDeviceSheet18=0
+ComponentLibIdentifierKind19=Library Name And Type
+ComponentLibraryIdentifier19=VIETTIEN_2.IntLib
+ComponentDesignItemID19=BLM18AG121SN1D
+ComponentSymbolReference19=BLM18AG121SN1D
+ComponentUpdate19=1
+ComponentIsDeviceSheet19=0
+ComponentLibIdentifierKind20=Library Name And Type
+ComponentLibraryIdentifier20=VIETTIEN_2.IntLib
+ComponentDesignItemID20=BM02B-SRSS-TB(LF)(SN)
+ComponentSymbolReference20=BM02B-SRSS-TB(LF)(SN)
+ComponentUpdate20=1
+ComponentIsDeviceSheet20=0
+ComponentLibIdentifierKind21=Library Name And Type
+ComponentLibraryIdentifier21=VIETTIEN_2.IntLib
+ComponentDesignItemID21=BM04B-SRSS-TB
+ComponentSymbolReference21=BM04B-SRSS-TB
+ComponentUpdate21=1
+ComponentIsDeviceSheet21=0
+ComponentLibIdentifierKind22=Library Name And Type
+ComponentLibraryIdentifier22=VIETTIEN_2.IntLib
+ComponentDesignItemID22=CH343P
+ComponentSymbolReference22=CH343P
+ComponentUpdate22=1
+ComponentIsDeviceSheet22=0
+ComponentLibIdentifierKind23=Library Name And Type
+ComponentLibraryIdentifier23=VIETTIEN_2.IntLib
+ComponentDesignItemID23=CIGT201610EH1R0MNE
+ComponentSymbolReference23=CIGT201610EH1R0MNE
+ComponentUpdate23=1
+ComponentIsDeviceSheet23=0
+ComponentLibIdentifierKind24=Library Name And Type
+ComponentLibraryIdentifier24=VIETTIEN_2.IntLib
+ComponentDesignItemID24=DIO7003HEST5
+ComponentSymbolReference24=DIO7003HEST5
+ComponentUpdate24=1
+ComponentIsDeviceSheet24=0
+ComponentLibIdentifierKind25=Library Name And Type
+ComponentLibraryIdentifier25=VIETTIEN_2.IntLib
+ComponentDesignItemID25=ECS-250-6-33B2-CTN-TR3
+ComponentSymbolReference25=ECS-250-6-33B2-CTN-TR3
+ComponentUpdate25=1
+ComponentIsDeviceSheet25=0
+ComponentLibIdentifierKind26=Library Name And Type
+ComponentLibraryIdentifier26=VIETTIEN_2.IntLib
+ComponentDesignItemID26=EMH4T2R
+ComponentSymbolReference26=EMH4T2R
+ComponentUpdate26=1
+ComponentIsDeviceSheet26=0
+ComponentLibIdentifierKind27=Library Name And Type
+ComponentLibraryIdentifier27=VIETTIEN_2.IntLib
+ComponentDesignItemID27=ES8311
+ComponentSymbolReference27=ES8311
+ComponentUpdate27=1
+ComponentIsDeviceSheet27=0
+ComponentLibIdentifierKind28=Library Name And Type
+ComponentLibraryIdentifier28=VIETTIEN_2.IntLib
+ComponentDesignItemID28=ESD5311X
+ComponentSymbolReference28=ESD5311X
+ComponentUpdate28=1
+ComponentIsDeviceSheet28=0
+ComponentLibIdentifierKind29=Library Name And Type
+ComponentLibraryIdentifier29=VIETTIEN_2.IntLib
+ComponentDesignItemID29=ESD5451N-2_TR
+ComponentSymbolReference29=ESD5451N-2_TR
+ComponentUpdate29=1
+ComponentIsDeviceSheet29=0
+ComponentLibIdentifierKind30=Library Name And Type
+ComponentLibraryIdentifier30=VIETTIEN_2.IntLib
+ComponentDesignItemID30=ESP32-C5-MINI-1U
+ComponentSymbolReference30=ESP32-C5-MINI-1U
+ComponentUpdate30=1
+ComponentIsDeviceSheet30=0
+ComponentLibIdentifierKind31=Library Name And Type
+ComponentLibraryIdentifier31=VIETTIEN_2.IntLib
+ComponentDesignItemID31=ESP32-P4NRW32X
+ComponentSymbolReference31=ESP32-P4NRW32X
+ComponentUpdate31=1
+ComponentIsDeviceSheet31=0
+ComponentLibIdentifierKind32=Library Name And Type
+ComponentLibraryIdentifier32=VIETTIEN_2.IntLib
+ComponentDesignItemID32=FXL0420-XRX-M
+ComponentSymbolReference32=FXL0420-XRX-M
+ComponentUpdate32=1
+ComponentIsDeviceSheet32=0
+ComponentLibIdentifierKind33=Library Name And Type
+ComponentLibraryIdentifier33=VIETTIEN_2.IntLib
+ComponentDesignItemID33=GD25Q128ESIGR
+ComponentSymbolReference33=GD25Q128ESIGR
+ComponentUpdate33=1
+ComponentIsDeviceSheet33=0
+ComponentLibIdentifierKind34=Library Name And Type
+ComponentLibraryIdentifier34=VIETTIEN_2.IntLib
+ComponentDesignItemID34=header
+ComponentSymbolReference34=header
+ComponentUpdate34=1
+ComponentIsDeviceSheet34=0
+ComponentLibIdentifierKind35=Library Name And Type
+ComponentLibraryIdentifier35=VIETTIEN_2.IntLib
+ComponentDesignItemID35=IP101GRI
+ComponentSymbolReference35=IP101GRI
+ComponentUpdate35=1
+ComponentIsDeviceSheet35=0
+ComponentLibIdentifierKind36=Library Name And Type
+ComponentLibraryIdentifier36=VIETTIEN_2.IntLib
+ComponentDesignItemID36=LPJ4284EENL
+ComponentSymbolReference36=LPJ4284EENL
+ComponentUpdate36=1
+ComponentIsDeviceSheet36=0
+ComponentLibIdentifierKind37=Library Name And Type
+ComponentLibraryIdentifier37=VIETTIEN_2.IntLib
+ComponentDesignItemID37=LTVS16H5.0ET5G
+ComponentSymbolReference37=LTVS16H5.0ET5G
+ComponentUpdate37=1
+ComponentIsDeviceSheet37=0
+ComponentLibIdentifierKind38=Library Name And Type
+ComponentLibraryIdentifier38=VIETTIEN_2.IntLib
+ComponentDesignItemID38=MMDT3906DW
+ComponentSymbolReference38=MMDT3906DW
+ComponentUpdate38=1
+ComponentIsDeviceSheet38=0
+ComponentLibIdentifierKind39=Library Name And Type
+ComponentLibraryIdentifier39=VIETTIEN_2.IntLib
+ComponentDesignItemID39=MP1605GTF-Z
+ComponentSymbolReference39=MP1605GTF-Z
+ComponentUpdate39=1
+ComponentIsDeviceSheet39=0
+ComponentLibIdentifierKind40=Library Name And Type
+ComponentLibraryIdentifier40=VIETTIEN_2.IntLib
+ComponentDesignItemID40=MP1658GTF-Z
+ComponentSymbolReference40=MP1658GTF-Z
+ComponentUpdate40=1
+ComponentIsDeviceSheet40=0
+ComponentLibIdentifierKind41=Library Name And Type
+ComponentLibraryIdentifier41=VIETTIEN_2.IntLib
+ComponentDesignItemID41=NS4150B
+ComponentSymbolReference41=NS4150B
+ComponentUpdate41=1
+ComponentIsDeviceSheet41=0
+ComponentLibIdentifierKind42=Library Name And Type
+ComponentLibraryIdentifier42=VIETTIEN_2.IntLib
+ComponentDesignItemID42=RB521S30
+ComponentSymbolReference42=RB521S30
+ComponentUpdate42=1
+ComponentIsDeviceSheet42=0
+ComponentLibIdentifierKind43=Library Name And Type
+ComponentLibraryIdentifier43=VIETTIEN_2.IntLib
+ComponentDesignItemID43=RCLAMP0524PATCT
+ComponentSymbolReference43=RCLAMP0524PATCT
+ComponentUpdate43=1
+ComponentIsDeviceSheet43=0
+ComponentLibIdentifierKind44=Library Name And Type
+ComponentLibraryIdentifier44=VIETTIEN_2.IntLib
+ComponentDesignItemID44=SMF5.0CA
+ComponentSymbolReference44=SMF5.0CA
+ComponentUpdate44=1
+ComponentIsDeviceSheet44=0
+ComponentLibIdentifierKind45=Library Name And Type
+ComponentLibraryIdentifier45=VIETTIEN_2.IntLib
+ComponentDesignItemID45=SPU0410LR5H-QB
+ComponentSymbolReference45=SPU0410LR5H-QB
+ComponentUpdate45=1
+ComponentIsDeviceSheet45=0
+ComponentLibIdentifierKind46=Library Name And Type
+ComponentLibraryIdentifier46=VIETTIEN_2.IntLib
+ComponentDesignItemID46=TSX-3225_40.0000MF10Y-W6
+ComponentSymbolReference46=TSX-3225_40.0000MF10Y-W6
+ComponentUpdate46=1
+ComponentIsDeviceSheet46=0
+ComponentLibIdentifierKind47=Library Name And Type
+ComponentLibraryIdentifier47=VIETTIEN_2.IntLib
+ComponentDesignItemID47=USB-A3-C31-D-RA-CS1
+ComponentSymbolReference47=USB-A3-C31-D-RA-CS1
+ComponentUpdate47=1
+ComponentIsDeviceSheet47=0
+
+[NetInfos]
+Net1=NetName=CSI_CLK_N|NetColor=$0030114C
+Net2=NetName=CSI_CLK_P|NetColor=$0030114C
+Net3=NetName=CSI_D0_N|NetColor=$00794DA6
+Net4=NetName=CSI_D0_P|NetColor=$00794DA6
+Net5=NetName=CSI_D1_N|NetColor=$00471B74
+Net6=NetName=CSI_D1_P|NetColor=$00471B74
+Net7=NetName=DSI_CLK_N|NetColor=$003D340C
+Net8=NetName=DSI_CLK_P|NetColor=$003D340C
+Net9=NetName=DSI_D0_N|NetColor=$008E8145
+Net10=NetName=DSI_D0_P|NetColor=$008E8145
+Net11=NetName=DSI_D1_N|NetColor=$005C4F13
+Net12=NetName=DSI_D1_P|NetColor=$005C4F13
+Net13=NetName=ESP_3V3|NetColor=$006666E0
+Net14=NetName=ESP_LDO_VO1|NetColor=$00043F78
+Net15=NetName=ESP_LDO_VO2|NetColor=$00065FB4
+Net16=NetName=ESP_LDO_VO3|NetColor=$003891E6
+Net17=NetName=ESP_LDO_VO4|NetColor=$006BB2F6
+Net18=NetName=ESP_VDD_HP|NetColor=$000090BF
+Net19=NetName=NetC11_1|NetColor=$006666E0
+Net20=NetName=NetC6_2|NetColor=$006666E0
+Net21=NetName=PHY_3V3|NetColor=$00471B74
+Net22=NetName=RD_N|NetColor=$004D1220
+Net23=NetName=RD_P|NetColor=$004D1220
+Net24=NetName=TD_N|NetColor=$00FF0099
+Net25=NetName=TD_P|NetColor=$00FF0099
+Net26=NetName=USB0_5V|NetColor=$00000098
+Net27=NetName=USB1_5V|NetColor=$00AFB8E6
+Net28=NetName=USB1_C5_D_N|NetColor=$00A74E67
+Net29=NetName=USB1_C5_D_P|NetColor=$00A74E67
+Net30=NetName=USB1_D_N|NetColor=$00FF0099
+Net31=NetName=USB1_D_P|NetColor=$00FF0099
+Net32=NetName=VBUS_OUT|NetColor=$006B7EDD
+Net33=NetName=VCC_5V|NetColor=clRed
+Net34=NetName=VDD|NetColor=$00794DA6
+Net35=NetName=VDD_FLASH|NetColor=$0000607F
+Net36=NetName=VSS|NetColor=$00471B74
 
 [Comparison Options]
 ComparisonOptions0=Kind=Net|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0
